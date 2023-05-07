@@ -10,6 +10,20 @@ Finally, you will learn how to build a RESTful API using Python and MySQL, cover
 
 This course is designed for beginners with little to no experience in any of the topics covered. Upon completion of the course, you will have the skills and knowledge necessary to use the command line, version control, Python, MySQL, and API development to manage code and build robust and scalable applications. You will also receive a certificate of completion upon passing the final project.
 
+## Practicalities
+
+### Prerequisite
+
+- Strong desire and motivation, internet, computer, time and tuition fee
+
+### Instructor
+
+- [Asabeneh Yetayeh](https://testimonial-vdzd.onrender.com/)
+
+### Starting Date
+
+- 15 May 2013
+
 ## **COMMAND LINE**
 
 ---
