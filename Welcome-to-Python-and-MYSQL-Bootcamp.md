@@ -1,14 +1,14 @@
 # **Python and MYSQL Bootcamp**
 
-By the end of training, you will have a comprehensive understanding of command line usage, version control, Python programming, MySQL database management, and API development.
+By the end of the training, you will have a comprehensive understanding of **command line usage**, **version control**, **Python programming**, **MySQL database management**, and **API development**.
 
-You will learn how to use the command line to navigate and manage files and directories, as well as how to use version control with Git and GitHub to manage code changes.
+You will learn how to use the *command line* to navigate and manage files and directories, as well as how to use *version control* with **Git** and **GitHub** to manage code changes both on local computer and remote repositories.
 
-You will also learn Python programming as well as how to use Python to work with MySQL databases, including creating databases, querying data, and managing security.
+You will also learn **Python programming** as well as how to use Python to work with MySQL databases, *including creating databases*, *querying data*, and *managing security*.
 
-Finally, you will learn how to build a RESTful API using Python and MySQL, covering topics such as designing the API, connecting to the database, testing the API, securing the API, and deploying the API to a server.
+Finally, you will learn how to build a **RESTful API** using Python and MySQL, covering topics such as designing the API, connecting to the database, testing the API, securing the API, and deploying the API to a server.
 
-This course is designed for beginners with little to no experience in any of the topics covered. Upon completion of the course, you will have the skills and knowledge necessary to use the command line, version control, Python, MySQL, and API development to manage code and build robust and scalable applications. You will also receive a certificate of completion upon passing the final project.
+This course is designed for beginners with little to no experience in any of the topics covered. Upon completion of the course, you will have the skills and knowledge necessary to use the **command line**, **version control**, **Python**, **MySQL**, and **API development** to manage code and build robust and scalable applications. You will also receive a certificate of completion upon passing the final project.
 
 ## Practicalities
 
