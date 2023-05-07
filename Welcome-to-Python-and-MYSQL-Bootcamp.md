@@ -6,7 +6,7 @@ You will learn how to use the *command line* to navigate and manage files and di
 
 You will also learn **Python programming** as well as how to use Python to work with MySQL databases, *including creating databases*, *querying data*, and *managing security*.
 
-Finally, you will learn how to build a **RESTful API** using Python and MySQL, covering topics such as designing the API, connecting to the database, testing the API, securing the API, and deploying the API to a server.
+Finally, you will learn how to build a **RESTful API** using Python and MySQL, covering topics such as *designing the API*, *connecting to the database*, *testing the API*, *securing the API*, and *deploying the API to a server*.
 
 This course is designed for beginners with little to no experience in any of the topics covered. Upon completion of the course, you will have the skills and knowledge necessary to use the **command line**, **version control**, **Python**, **MySQL**, and **API development** to manage code and build robust and scalable applications. You will also receive a certificate of completion upon passing the final project.
 
